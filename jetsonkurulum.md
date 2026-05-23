@@ -161,6 +161,38 @@ cap.release()
 cv2.destroyAllWindows()
 ```
 
+## Test Sonuçları
+
+Eğitilen modelin validasyon seti üzerindeki performans metrikleri:
+
+| Metrik | Değer |
+|--------|-------|
+| **Precision** | 0.98 |
+| **Recall** | 0.999 |
+| **mAP50** | 0.995 |
+| **mAP50-95** | 0.95 |
+| **Inference Süresi** | ~16 ms/frame |
+
+Aşağıda test setinden seçilen örnek tespit sonuçları yer almaktadır. Tüm görsellerde vana bounding box'ları ve güven skorları model tarafından otomatik olarak çizilmiştir.
+
+### Gerçek Koşullar (Real Conditions)
+
+![Real Conditions 1](test_results/real_conditions_1.jpg)
+
+![Real Conditions 2](test_results/real_conditions_2.jpg)
+
+### Sualtı Frame Tespitleri
+
+![Frame Test 1](test_results/frame_test_1.jpg)
+
+![Frame Test 2](test_results/frame_test_2.jpg)
+
+### Farklı Açı ve Düşük Kontrast
+
+![Side Test](test_results/side_test_1.jpg)
+
+![Low Contrast Test](test_results/low_contrast_test.jpg)
+
 ## Sorun Giderme (Troubleshooting)
 
 **"npvmodel veya jetson_clocks command not found" Hatası:**
